@@ -1,3 +1,5 @@
+// Copyright (c) 2026 @KAVRU. All rights reserved. Unauthorized use or distribution is strictly prohibited. -->
+
 const hostLabel = document.getElementById("host-label");
 const siteToggle = document.getElementById("site-toggle");
 const globalToggle = document.getElementById("global-toggle");
