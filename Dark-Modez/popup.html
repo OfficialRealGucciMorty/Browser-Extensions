@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dark Modez</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="header">
+        <h1>Dark Modez</h1>
+        <span id="host-label" class="host">loading...</span>
+      </header>
+
+      <label class="row">
+        <span>This site</span>
+        <input id="site-toggle" type="checkbox" />
+      </label>
+
+      <label class="row">
+        <span>Default for all sites</span>
+        <input id="global-toggle" type="checkbox" />
+      </label>
+
+      <button id="reset-btn" class="reset" type="button">Reset site override</button>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
