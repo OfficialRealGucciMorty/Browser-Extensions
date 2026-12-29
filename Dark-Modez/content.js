@@ -1,3 +1,5 @@
+// Copyright (c) 2026 @KAVRU. All rights reserved. Unauthorized use or distribution is strictly prohibited.
+
 (() => {
   const STYLE_ID = "dark-modez-style";
   const host = location.hostname || "__default__";
